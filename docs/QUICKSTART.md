@@ -1,6 +1,6 @@
 # Quickstart
 
-Use Python 3.11+ (this release was tested on Linux x86-64 with Python 3.13.5). No third-party package is needed for running from source.
+Use Python 3.11+ (this exact release was qualified on Linux x86-64 with Python 3.12.16 and 3.13.5). No third-party package is needed for running from source.
 
 ```sh
 PYTHONPATH=src python -m sage_judge --version
@@ -39,3 +39,5 @@ PYTHONPATH=src python -m sage_judge verify --root ./work --record decision.json 
 Output must be a new file; existing files are not overwritten. CLI file adjudication uses default limits; the API can supply explicit bounded limits. Exit 0 means command success, 2 invalid input/refusal, 3 replay failed. Never treat a process exit status as business authorisation.
 
 Build and install from an approved checkout using the commands in [Reproducibility](REPRODUCIBILITY.md).
+
+For the separate opt-in formal reasoning API and evaluate/verify commands, see [Formal workflow](../src/sage_judge/docs/FORMAL_WORKFLOW.md).

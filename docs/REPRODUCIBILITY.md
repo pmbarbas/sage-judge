@@ -13,7 +13,7 @@ The custom PEP 517 backend verifies a positive SHA-256 source allowlist and uses
 If pip is already available, install the exact wheel offline:
 
 ```sh
-python -m pip install --no-index --no-deps --no-cache-dir --disable-pip-version-check --target ./installed dist/sage_judge-0.1.0-py3-none-any.whl
+python -m pip install --no-index --no-deps --no-cache-dir --disable-pip-version-check --target ./installed dist/sage_judge-0.2.0-py3-none-any.whl
 PYTHONPATH=./installed python -m sage_judge --version
 PYTHONPATH=./installed python -m sage_judge demo --case inspection_conflict
 ```

@@ -21,3 +21,7 @@ Proposal text is not interpreted. Source-to-fact mappings remain trusted input a
 ## Supported fragment
 
 The API validates the finite theory and conservatively refuses reachable rules with body-only variables or body arguments differing from the query tuple, rather than reporting complete coverage over an omitted dependency. This is a fail-closed restriction, not general cross-entity inference.
+
+## Optional formal reasoning
+
+The solver is a candidate-answer producer, not a source of authority. The checker verifies certificates against caller-owned formulas and limits. A caller must retain the original request independently of its result. The checker does not authenticate the premises or the person supplying them. The optional native library and interpreter are trusted for execution; a hash pin identifies bytes, not their safety. Resource checks and subprocess deadlines are not a hostile-code or whole-host security boundary. The default route is pure Python, and verification does not start the native worker.

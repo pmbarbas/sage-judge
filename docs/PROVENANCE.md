@@ -1,7 +1,7 @@
 # Source provenance and release scope
 
-This release tree is derived from the bounded SAGE-Judge a3 reference candidate, with curated documentation, distribution identity changes and additional synthetic demonstrations. The finite formal engine, proof checker and reviewed mapping implementation are retained unchanged. The source allowlist binds the included files to exact bytes.
+The initial v0.1.0 release comprised source-bound reviewed admission and finite signed-Horn adjudication. This version retains those modules and adds a separate bounded formal reasoning engine, proof/certificate verification, an optional native solver interface, and a request-file workflow. The source allowlist binds exact distributed file bytes.
 
-The release scope is limited to the included implementation, documentation and synthetic fixtures. Historical research archives, private experiments and unrelated projects are not included. The software declares no third-party build or runtime dependencies. Standard-library imports do not themselves establish rights to the project source.
+Only the included implementation, documentation and synthetic fixtures are distributed. No external benchmark datasets, upstream evaluation adapters, native solver binary, historical research archives or private experiments are included. The package has no mandatory third-party build or runtime dependencies. Optional Z3 is a separate project: https://github.com/Z3Prover/z3. Users obtain and verify that library separately under its own licence.
 
 The included LICENSE specifies the distribution terms. Technical provenance and text scans are not independent legal clearance, patentability or freedom-to-operate opinions.

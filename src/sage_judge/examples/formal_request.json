@@ -1,0 +1,1 @@
+{"premises":["Approved(acme)","∀x (Approved(x)→Registered(x))"],"query":"Registered(acme)","opt_in":true}

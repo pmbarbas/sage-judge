@@ -6,7 +6,7 @@ from pathlib import Path,PurePosixPath
 ROOT=Path(__file__).resolve().parent
 ALLOWLIST=ROOT/"SOURCE_ALLOWLIST.json"
 DIST="sage_judge"
-VERSION="0.1.0"
+VERSION="0.2.0"
 DIST_INFO=f"{DIST}-{VERSION}.dist-info"
 WHEEL_NAME=f"{DIST}-{VERSION}-py3-none-any.whl"
 SDIST_NAME=f"{DIST}-{VERSION}.tar.gz"
@@ -17,7 +17,19 @@ PACKAGE_FILES=(
  "src/sage_judge/schemas/p01_sve_v1_1.schema.json","src/sage_judge/schemas/bundle.schema.json","src/sage_judge/schemas/decision_record.schema.json",
  "src/sage_judge/docs/API_CONTRACT.md","src/sage_judge/docs/ERROR_CATALOGUE.md","src/sage_judge/docs/EXTENDING_DOMAINS.md","src/sage_judge/docs/SCHEMA_REFERENCE.md",
  "src/sage_judge/examples/inspection_positive.json", "src/sage_judge/examples/inspection_unknown.json",
- "src/sage_judge/examples/inspection_conflict.json", "src/sage_judge/examples/unsupported_dependency.json")
+ "src/sage_judge/examples/inspection_conflict.json", "src/sage_judge/examples/unsupported_dependency.json",
+ "src/sage_judge/reasoning/formal.py",
+ "src/sage_judge/reasoning/certsolver.py",
+ "src/sage_judge/reasoning/certverify.py",
+ "src/sage_judge/reasoning/portfolio.py",
+ "src/sage_judge/reasoning/classical.py",
+ "src/sage_judge/reasoning/z3_provider.py",
+ "src/sage_judge/reasoning/z3_worker.py",
+ "src/sage_judge/reasoning/__init__.py",
+ "src/sage_judge/reasoning/__main__.py",
+ "src/sage_judge/reasoning/request.py",
+ "src/sage_judge/docs/FORMAL_WORKFLOW.md",
+ "src/sage_judge/examples/formal_request.json")
 
 def get_requires_for_build_wheel(config_settings=None): return []
 def get_requires_for_build_sdist(config_settings=None): return []

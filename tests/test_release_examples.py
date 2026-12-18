@@ -13,7 +13,7 @@ class ReleaseExampleTests(unittest.TestCase):
         self.assertEqual(a.read_bytes(), b.read_bytes())
         return json.loads(a.read_text())
     def test_release_identity(self):
-        self.assertEqual(__version__, "0.1.0")
+        self.assertEqual(__version__, "0.2.0")
     def test_published_example_outcomes_and_replay(self):
         for name, posture, verdict in [("inspection_positive", "SUPPORTED", "KEEP"), ("inspection_unknown", "UNKNOWN", "REVIEW"), ("inspection_conflict", "BOTH", "REVIEW")]:
             with self.subTest(name=name):
